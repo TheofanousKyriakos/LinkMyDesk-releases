@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LinkMyDesk privacy policy</title>
+<style>
+  :root { --bg: #f6f7fb; --card: #ffffff; --fg: #18202e; --muted: #5f6a7e; --accent: #2f62d6; --line: #d7dde8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141924; --card: #1b2130; --fg: #e5e9f2; --muted: #9aa4b8; --accent: #7aa2ff; --line: #2a3242; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px; }
+  h1 { font-size: 1.8rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin-top: 32px; }
+  p.date { color: var(--muted); margin-top: 0; }
+  ul { padding-left: 1.2em; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="date">LinkMyDesk · last updated 1 December 2026</p>
+
+  <p>LinkMyDesk is a Windows app made by a private developer for themselves and a few friends. This page explains what the app does with your data, in particular when you connect a Google or Microsoft account.</p>
+
+  <h2>The short version</h2>
+  <ul>
+    <li>Your mail, calendar and files stay on your own PC.</li>
+    <li>There is no LinkMyDesk server that receives or stores your mail, calendar, contacts or files.</li>
+    <li>Nothing is sold, shared with others, or used for advertising.</li>
+  </ul>
+
+  <h2>Google and Microsoft accounts</h2>
+  <p>When you choose "Sign in with Google" or "Sign in with Microsoft", you sign in on Google's or Microsoft's own page and decide what LinkMyDesk may access. LinkMyDesk then:</p>
+  <ul>
+    <li>reads, creates, changes and deletes appointments in your calendar, only when you use the calendar in the app;</li>
+    <li>reads and sends mail of that account, only when you use the mail panel (Microsoft accounts);</li>
+    <li>keeps the sign-in tokens on your PC only, encrypted with your Windows account (Windows DPAPI). They are never sent anywhere other than to Google or Microsoft themselves.</li>
+  </ul>
+  <p>The data comes directly from Google or Microsoft to the app on your PC. A copy of recent mail and appointments is kept on your PC so you can read them offline. LinkMyDesk does not send this data to the developer or to anyone else.</p>
+  <p>LinkMyDesk's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Other data</h2>
+  <ul>
+    <li><strong>Calls, chat, files and screen sharing</strong> travel directly between the PCs involved, encrypted. When a direct connection isn't possible, an encrypted relay passes them on without being able to read them.</li>
+    <li><strong>Messages for someone who is offline</strong> wait encrypted ("sealed") on the app's signaling service until they come online; the service can't read them.</li>
+    <li><strong>Mail account passwords</strong> (for providers like GMX or web.de) are stored on your PC, encrypted with your Windows account, and only sent to that mail provider.</li>
+  </ul>
+
+  <h2>Removing your data</h2>
+  <p>Disconnect an account in the app at any time; its tokens and saved copies are deleted from your PC. You can also remove LinkMyDesk's access in your <a href="https://myaccount.google.com/permissions">Google account</a> or <a href="https://account.live.com/consent/Manage">Microsoft account</a>. Uninstalling the app removes everything it stored.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: contact the developer through the support e-mail shown on Google's or Microsoft's sign-in screen for LinkMyDesk, or on GitHub at <a href="https://github.com/TheofanousKyriakos">github.com/TheofanousKyriakos</a>.</p>
+
+  <p><a href="./">← LinkMyDesk</a></p>
+</main>
+</body>
+</html>
